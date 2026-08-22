@@ -30,4 +30,8 @@ Node.js ve Express.js ile geliştirilmiş Görev ve Proje Yönetim Sistemi API's
 - dotenv
 
 ## Geliştirici
+
 Tekin Mert Ataman
+
+GitHub:
+https://github.com/Tekinmert
