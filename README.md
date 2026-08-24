@@ -1,33 +1,72 @@
-# TaskFlow API
+# TaskFlow API 🚀
 
-Node.js ve Express.js ile geliştirilmiş Görev ve Proje Yönetim Sistemi API'si.
+Node.js ve Express.js kullanılarak geliştirilmiş görev yönetimi REST API
+projesidir.
+
+## Proje Hakkında
+
+TaskFlow API, kullanıcıların görev oluşturma, listeleme, güncelleme ve
+silme işlemlerini gerçekleştirebildiği backend uygulamasıdır.
+
+## Özellikler
+
+-   Görev oluşturma
+-   Görev listeleme
+-   Görev detaylarını görüntüleme
+-   Görev güncelleme
+-   Görev silme
+-   Önceliğe göre filtreleme
+-   Görev arama
+-   Sayfalama desteği
+-   Logger Middleware kullanımı
+-   Validation Middleware kullanımı
+
+## Kullanılan Teknolojiler
+
+-   Node.js
+-   Express.js
+-   JavaScript
+-   REST API
+-   JSON veri yönetimi
+-   FS Modülü
+-   dotenv
 
 ## Kurulum
 
-1. `npm install`
-2. `.env` dosyasını düzenle (PORT ayarla)
-3. `npm run dev` ile geliştirme modunda çalıştır
+``` bash
+npm install
+npm run dev
+```
 
 ## API Endpoint'leri
 
-| Metod | URL | Açıklama |
-| :--- | :--- | :--- |
-| GET | `/api/tasks` | Tüm görevleri listele (filtreleme + sayfalama desteği) |
-| GET | `/api/tasks/:id` | Tek bir görevi getir |
-| POST | `/api/tasks` | Yeni görev oluştur |
-| PUT | `/api/tasks/:id` | Görevi güncelle |
-| DELETE | `/api/tasks/:id` | Görevi sil |
+  Method   Endpoint         Açıklama
+  -------- ---------------- -------------------------
+  GET      /api/tasks       Tüm görevleri listeleme
+  GET      /api/tasks/:id   Tek görev görüntüleme
+  POST     /api/tasks       Yeni görev oluşturma
+  PUT      /api/tasks/:id   Görev güncelleme
+  DELETE   /api/tasks/:id   Görev silme
 
-### Örnek Filtreleme
-- `/api/tasks?oncelik=yüksek`
-- `/api/tasks?arama=proje`
-- `/api/tasks?sayfa=1&limit=5`
+## Filtreleme ve Arama
 
-## Teknolojiler
-- Node.js
-- Express.js
-- FS Modülü (JSON dosya depolama) - Async/Await ile
-- dotenv
+    GET /api/tasks?oncelik=yüksek
+    GET /api/tasks?arama=proje
+    GET /api/tasks?sayfa=1&limit=5
+
+## API Testleri
+
+Postman kullanılarak CRUD testleri yapılmıştır:
+
+-   GET
+-   POST
+-   PUT
+-   DELETE
+
+## GitHub Repository
+
+https://github.com/Tekinmert/taskflow-api
 
 ## Geliştirici
+
 Tekin Mert Ataman
